@@ -1,0 +1,35 @@
+{
+  "agents": [
+    {
+      "name": "Customer Simulator Voice Agent",
+      "agent_id": "69abd45ef72f7c840542544c",
+      "type": "voice",
+      "trigger": "Start Coaching Session"
+    },
+    {
+      "name": "Real-Time Coaching Manager",
+      "agent_id": "69abd434805c08b674266cf1",
+      "type": "manager",
+      "trigger": "Auto (continuous during active session)",
+      "sub_agents": ["Emotion Detection Agent", "Empathy Coaching Agent"]
+    },
+    {
+      "name": "Emotion Detection Agent",
+      "agent_id": "69abd41f5e067664deb7d87c",
+      "type": "sub-agent",
+      "trigger": "Auto (via Manager)"
+    },
+    {
+      "name": "Empathy Coaching Agent",
+      "agent_id": "69abd41f25be0669334932b6",
+      "type": "sub-agent",
+      "trigger": "Auto (via Manager)"
+    },
+    {
+      "name": "Post-Call Feedback Agent",
+      "agent_id": "69abd45f5e067664deb7d87e",
+      "type": "independent",
+      "trigger": "Get Feedback button"
+    }
+  ]
+}

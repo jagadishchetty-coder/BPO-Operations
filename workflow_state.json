@@ -1,0 +1,7 @@
+{
+  "customer_simulator_voice_agent_id": "69abd45ef72f7c840542544c",
+  "coaching_manager_agent_id": "69abd434805c08b674266cf1",
+  "emotion_detection_agent_id": "69abd41f5e067664deb7d87c",
+  "empathy_coaching_agent_id": "69abd41f25be0669334932b6",
+  "post_call_feedback_agent_id": "69abd45f5e067664deb7d87e"
+}
